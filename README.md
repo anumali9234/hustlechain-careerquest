@@ -10,10 +10,10 @@ The idea behind it is simple: fake degrees and padded CVs are a real problem in 
 |---|---|
 | **Group members** | Anum Ali(24i-5531)_Shazil Khan(24i-5557)
 | **Network** | Ethereum Sepolia testnet (chain ID 11155111) |
-| **CareerQuest contract (ERC-721 Soulbound CV)** | `0xF123E46c29204fD0e0bdc2eecC7B608A8b57689F` → https://sepolia.etherscan.io/address/PASTE_CAREERQUEST_ADDRESS |
-| **HustleCoin token (ERC-20, HUSTLE)** | `0x4E9C1D0CDFe515b9176DA09c686a9F3643d6755c` → https://sepolia.etherscan.io/token/PASTE_HUSTLECOIN_ADDRESS |
-| **GitHub repository** | _https://github.com/your-username/hustlechain-careerquest_ |
-| **Demo video** | _optional link_ |
+| **CareerQuest contract (ERC-721 Soulbound CV)** | `0xF123E46c29204fD0e0bdc2eecC7B608A8b57689F` → https://sepolia.etherscan.io/address/0xF123E46c29204fD0e0bdc2eecC7B608A8b57689F|
+| **HustleCoin token (ERC-20, HUSTLE)** | `0x4E9C1D0CDFe515b9176DA09c686a9F3643d6755c` → https://sepolia.etherscan.io/token/0x4E9C1D0CDFe515b9176DA09c686a9F3643d6755c |
+| **GitHub repository** | https://github.com/anumali9234/hustlechain-careerquest/tree/main|
+
 
 ---
 
